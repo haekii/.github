@@ -1,4 +1,4 @@
-name: 이슈
+name: 기본 이슈
 description: 문제와 배경을 핵심만 적습니다. 해결 방안은 나중에 채워도 됩니다.
 body:
   - type: textarea
